@@ -25,8 +25,8 @@ $niveles = $service->getAll();
     <td><?= $n['nombre'] ?></td>
     <td><?= $n['orden'] ?></td>
     <td>
-        <a href="EditarNivel.php?id=<?= $n['id'] ?>">Editar</a>
-        <a href="EliminarNivel.php?delete=<?= $n['id'] ?>" onclick="return confirm('¿Eliminar?')">Eliminar</a>
+        <a href="AgregarNivel.php?id=<?= $n['id'] ?>">Editar</a>
+        <a href="ListaNivels.php?delete=<?= $n['id'] ?>" onclick="return confirm('¿Eliminar?')">Eliminar</a>
     </td>
 </tr>
 <?php endforeach; ?>

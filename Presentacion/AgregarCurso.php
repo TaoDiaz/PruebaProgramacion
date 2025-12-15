@@ -14,7 +14,7 @@ if (isset($_GET['id'])) {
 
 if ($_POST) {
     $cursoService->guardarCurso($_POST);
-    header('Location: cursos_listar.php');
+    header('Location: AgregarCruso.php');
     exit;
 }
 ?>

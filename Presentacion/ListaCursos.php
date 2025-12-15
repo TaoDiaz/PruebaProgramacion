@@ -1,13 +1,15 @@
 <?php
 
-require_once 'services/CursoService.php';
+require_once '../Logica/CursoService.php';
 $service = new CursoService();
+
 
 if (isset($_GET['delete'])) {
     $service->eliminarCurso($_GET['delete']);
-    header('Location: cursos_listar.php');
+    header('Location: ListarCurso.php');
     exit;
 }
+
 
 $cursos = $service->getCursoAll();
 ?>
@@ -26,8 +28,8 @@ $cursos = $service->getCursoAll();
     <td><?= $c['horas'] ?></td>
     <td><?= $c['fecha_inicio'] ?></td>
     <td>
-        <a href="EditarCruso.php?id=<?= $c['id'] ?>">Editar</a>
-        <a href="EliminarCurso.php?delete=<?= $c['id'] ?>" onclick="return confirm('¿Eliminar?')">Eliminar</a>
+        <a href="AgregarCurso.php?id=<?= $c['id'] ?>">Editar</a>
+        <a href="ListarCursos.php?delete=<?= $c['id'] ?>" onclick="return confirm('¿Eliminar?')">Eliminar</a>
     </td>
 </tr>
 <?php endforeach; ?>
